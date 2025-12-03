@@ -1,0 +1,45 @@
+:root{
+    --ancho: 20vw;
+}
+body{
+    padding: 20px;
+    padding-right: 20vw;
+    margin: auto;
+    justify-content: space-around;
+}
+#General{
+    display: grid;
+    grid-template-columns: 35% 65%;
+    gap: 5%;
+}
+
+#General div#Primero{
+    
+}
+
+#General div#Segundo{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 10px;   
+    height: 90vh;
+}
+
+#Segundo img{
+    background-color: aqua;
+    width: var(--ancho);
+    height: calc(var(--ancho) * 1.6);
+}
+
+
+
+#Primero a{
+    background-color: black;
+    color: white;
+    border-radius: 8px;
+    text-decoration: none;
+    padding: 8px 16px;
+}
+
+#General :first-child{
+
+}
